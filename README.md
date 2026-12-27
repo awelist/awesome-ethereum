@@ -101,6 +101,7 @@
 - **[Ethereum 101 by Binance Academy](https://academy.binance.com/en/articles/what-is-ethereum)** - An introductory guide to Ethereum.
 - **[CryptoZombies](https://cryptozombies.io/)** - A gamified platform for learning smart contract development.
 - **[EthHub](https://docs.ethhub.io/)** - A comprehensive resource hub for learning about Ethereum.
+- **[How to read a smart-contract audit report](https://defi-due-diligence.com/blog/how-to-read-a-smart-contract-audit-report/)** - A method for reading an audit report from scope to finding status, and for checking that the code it describes is the code deployed.
 
 ## Community and Forums
 
