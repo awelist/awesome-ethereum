@@ -54,6 +54,7 @@
 - **[OpenZeppelin Contracts](https://docs.openzeppelin.com/contracts/)** - A library of reusable, secure smart contracts for Ethereum.
 - **[Solhint](https://protofire.github.io/solhint/)** - A linter for Solidity code, providing best practices and security recommendations.
 - **[MythX](https://mythx.io/)** - A smart contract security analysis platform.
+- **[oksolc](https://github.com/okcontract/oksolc)** - A Solidity compiler written in Zig, for optimized via-IR compilation through the Standard JSON interface.
 
 ## Ethereum Tools and Libraries
 
